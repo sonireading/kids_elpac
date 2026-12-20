@@ -7,7 +7,8 @@ A simple, responsive, browser-based practice site for students.
 - **Grade 6 Study Notes:** main idea, inference, vocabulary in context, author's purpose and point of view, text structure, text evidence, summarizing, and comparing texts.
 - **Grade 6 Reading Quiz:** 20 original multiple-choice questions across informational, fiction, opinion, and paired passages.
 - Instant feedback and explanations, progress tracking, score summary, skill breakdown, answer review, and retry.
-- **Grade 3:** planned for a future update.
+- **Grade 3 Study Notes:** age-appropriate guidance on main idea, details, inference, vocabulary, story elements, sequence, author's purpose, and text evidence.
+- **Grade 3 Reading Quiz:** 20 original multiple-choice questions across four short passages, with instant feedback, explanations, progress tracking, score summary, skill breakdown, answer review, and retry.
 
 ## Run locally
 
